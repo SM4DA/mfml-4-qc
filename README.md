@@ -104,4 +104,5 @@ If you use this package, please consider citing the following articles:
 * TBA
 * TBA
 
-
+## Funding
+Versions 1.0.0 and 1.5.0 were released under funding by the SPP-2363 of the DFG. These versions were created within the [Zaspel Group](https://www.peter-zaspel.de/) at the University of Wuppertal.
